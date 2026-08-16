@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "EnrolmentProcessor": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7110"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker",
+      "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}",
+      "containerRunArguments": "--init",
+      "httpPort": 30606,
+      "useSSL": false
+    }
+  }
+}
